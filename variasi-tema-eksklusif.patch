@@ -1,0 +1,75 @@
+diff --git a/css/invite-enhance.css b/css/invite-enhance.css
+index 6a684c4..dedd0e4 100644
+--- a/css/invite-enhance.css
++++ b/css/invite-enhance.css
+@@ -186,3 +186,70 @@
+ 
+ @keyframes floatUp { 10%, 75% { opacity: .75; } to { translate: -25px -75vh; } }
+ @keyframes mist { from { translate: -80px 10vh; opacity: .15; } to { translate: 60px 45vh; opacity: .55; } }
++
++/* ===== Variasi tema Eksklusif: layout + animasi cover ===== */
++/* Teratai: kartu kubah, bunga mengapung */
++.t-teratai-kolam .invite-cover-foreground { background: rgba(255,255,255,.82); border-radius: 180px 180px 18px 18px; padding: 2.2rem 1rem 1rem; }
++.t-teratai-kolam .paper-tilt { animation: none; }
++.t-teratai-kolam .paper-tilt img:nth-child(2) { animation: float 5s ease-in-out infinite alternate; }
++/* Joglo: tetap pop-up, teks seperti tiket */
++.t-joglo-kertas .invite-cover-foreground { background: #fbf1dc; border: 2px dashed var(--acc); padding: 1rem; }
++/* Layang: ayunan angin, teks rata kiri */
++.t-layang-sawah .paper-tilt { animation: none; }
++.t-layang-sawah .paper-tilt img:nth-child(2) { transform-origin: 50% 100%; animation: sway 3.5s ease-in-out infinite alternate; }
++.t-layang-sawah .invite-cover-foreground { text-align: left; border-left: 5px solid var(--acc); padding-left: 1rem; }
++/* Antariksa: roket meluncur, panel kokpit */
++.t-antariksa-cilik .paper-tilt { animation: none; }
++.t-antariksa-cilik .paper-tilt img:nth-child(2) { animation: launch 1.8s ease-out both, float 3s 1.8s ease-in-out infinite alternate; }
++.t-antariksa-cilik .invite-cover-foreground { border: 2px solid var(--acc); border-radius: 28px; background: #fff; padding: 1rem; box-shadow: 0 0 0 6px #5b4b9a33; }
++.t-antariksa-cilik .invite-cover-names { text-transform: uppercase; letter-spacing: .18em; }
++/* Rembulan: tirai lingkaran, bingkai ganda */
++.t-rembulan-teduh .paper-tilt { animation: iris 2.2s ease-out both; }
++.t-rembulan-teduh .paper-tilt img:nth-child(2) { animation: rise 2.4s ease-out both; }
++.t-rembulan-teduh .invite-cover-foreground { border: 6px double var(--acc); padding: 1rem; background: #f4f3e8e6; }
++/* Balon: balon naik, stiker miring */
++.t-balon-pesta .paper-tilt { animation: none; }
++.t-balon-pesta .paper-tilt img:nth-child(2) { animation: launch 2.4s cubic-bezier(.2,.8,.3,1.2) both, sway 2.5s 2.4s ease-in-out infinite alternate; }
++.t-balon-pesta .invite-cover-foreground { background: #fff; border-radius: 24px; padding: 1rem; box-shadow: 8px 8px 0 var(--acc); animation: sticker .9s .5s cubic-bezier(.2,.9,.3,1.5) both; }
++/* Senja: Ken Burns, teks kiri */
++.t-senja-uluwatu .invite-parallax-layer img { animation: kenburns 14s ease-in-out infinite alternate; }
++.t-senja-uluwatu .invite-cover-foreground { text-align: left; }
++.t-senja-uluwatu .invite-cover-names { font-size: 3.4rem; line-height: 1.05; }
++/* Villa: jendela lengkung di atas kertas */
++.t-villa-zaitun .invite-cover { background: var(--paper); }
++.t-villa-zaitun .invite-parallax-stage { inset: 18px 28px 46% 28px; border-radius: 200px 200px 0 0; }
++.t-villa-zaitun .invite-cover-scrim { display: none; }
++.t-villa-zaitun .invite-cover-foreground { color: #3a3328; }
++.t-villa-zaitun .invite-cover-names { text-shadow: none; }
++.t-villa-zaitun .invite-parallax-hint { display: none; }
++/* Bromo: judul di atas, kabut bergerak */
++.t-kabut-bromo .invite-cover { justify-content: flex-start; }
++.t-kabut-bromo .invite-cover-scrim { background: linear-gradient(#100c0ad9, transparent 55%, #100c0ab3); }
++.t-kabut-bromo .invite-cover-scrim::after { content: ""; position: absolute; inset: 55% -50% 0; background: radial-gradient(closest-side, #ffffff80, transparent); animation: mist 12s ease-in-out infinite alternate; }
++.t-kabut-bromo .invite-cover-names { text-transform: uppercase; letter-spacing: .12em; }
++/* Lentera: kartu kaca di tengah, cahaya berkedip */
++.t-lentera-malam .invite-cover { justify-content: center; }
++.t-lentera-malam .invite-cover-foreground { background: #1a120c80; backdrop-filter: blur(6px); border: 1px solid #ffd89a80; border-radius: 999px 999px 24px 24px; padding: 2.5rem 1.2rem 1.2rem; }
++.t-lentera-malam .invite-cover-scrim::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 18% 22%, #ffb347aa, transparent 18%), radial-gradient(circle at 82% 14%, #ffd27faa, transparent 14%); animation: flicker 2.4s ease-in-out infinite alternate; }
++
++/* Animasi section saat di-scroll, beda tiap tema */
++@supports (animation-timeline: view()) {
++  :is(.t-teratai-kolam,.t-joglo-kertas,.t-layang-sawah,.t-antariksa-cilik,.t-rembulan-teduh,.t-balon-pesta,.t-senja-uluwatu,.t-villa-zaitun,.t-kabut-bromo,.t-lentera-malam) .invite-content > :not(.invite-toolbar) { animation: var(--reveal, rise) linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
++  .t-joglo-kertas, .t-villa-zaitun { --reveal: unfold; }
++  .t-layang-sawah, .t-senja-uluwatu { --reveal: slide; }
++  .t-antariksa-cilik, .t-balon-pesta { --reveal: sticker; }
++  .t-rembulan-teduh, .t-kabut-bromo { --reveal: focus; }
++}
++@keyframes float { to { transform: translateY(-14px); } }
++@keyframes sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
++@keyframes launch { from { transform: translateY(90%); } to { transform: translateY(0); } }
++@keyframes iris { from { clip-path: circle(0 at 50% 25%); } to { clip-path: circle(150% at 50% 25%); } }
++@keyframes rise { from { opacity: 0; transform: translateY(50px); } }
++@keyframes sticker { from { opacity: 0; transform: scale(.6) rotate(-8deg); } to { transform: rotate(-1.5deg); } }
++@keyframes kenburns { to { transform: scale(1.18) translateX(-4%); } }
++@keyframes mist { from { transform: translateX(-20%); } to { transform: translateX(20%); } }
++@keyframes flicker { from { opacity: .35; } to { opacity: 1; } }
++@keyframes unfold { from { opacity: 0; transform: perspective(700px) rotateX(-50deg); } }
++@keyframes slide { from { opacity: 0; transform: translateX(-60px); } }
++@keyframes focus { from { opacity: 0; filter: blur(10px); } }
++@media (prefers-reduced-motion: reduce) { .invite-app *, .invite-app *::after { animation: none !important; } }

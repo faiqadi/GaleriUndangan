@@ -4,8 +4,8 @@ Website katalog, price list, pratinjau sample interaktif, dan formulir pemesanan
 
 ## Fitur Utama
 
-- **Price List Terjangkau**: 4 pilihan paket mulai dari **Rp 49.000** (Paket Hemat, Populer, Eksklusif, dan Custom Full) + daftar add-on opsional.
-- **Katalog & Live Sample Interaktif**: 6 tema undangan (Pernikahan, Khitanan, Ulang Tahun, Aqiqah & Syukuran) lengkap dengan filter kategori dan modal preview interaktif (tampilan HP/Desktop, tombol *Buka Undangan*, countdown live, amplop digital + salin rekening, serta demo RSVP & ucapan).
+- **Price List Terjangkau**: 4 pilihan paket mulai dari **Rp 59.000** (Paket Hemat, Populer, Eksklusif, dan Custom Full) + daftar add-on opsional.
+- **Katalog & Live Sample Interaktif**: 16 tema undangan (Pernikahan, Khitanan, Ulang Tahun, Aqiqah & Syukuran) lengkap dengan filter kategori dan modal preview interaktif (tampilan HP/Desktop, tombol *Buka Undangan*, countdown live, amplop digital + salin rekening, serta demo RSVP & ucapan).
 - **Form Request Custom Undangan**: Pelanggan dapat mengisi jenis acara, paket, referensi tema, estimasi budget, tanggal acara, dan catatan custom lalu mengirim ringkasan terstruktur langsung ke WhatsApp Anda atau menyalin ke clipboard.
 - **Siap Deploy di Vercel**: Sudah dilengkapi `vercel.json` (clean URLs, security headers, cache headers) tanpa proses build yang rumit.
 

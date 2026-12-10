@@ -1,0 +1,213 @@
+diff --git a/README.md b/README.md
+index 9121c5f..2fceaac 100644
+--- a/README.md
++++ b/README.md
+@@ -4,8 +4,8 @@ Website katalog, price list, pratinjau sample interaktif, dan formulir pemesanan
+ 
+ ## Fitur Utama
+ 
+-- **Price List Terjangkau**: 4 pilihan paket mulai dari **Rp 49.000** (Paket Hemat, Populer, Eksklusif, dan Custom Full) + daftar add-on opsional.
+-- **Katalog & Live Sample Interaktif**: 6 tema undangan (Pernikahan, Khitanan, Ulang Tahun, Aqiqah & Syukuran) lengkap dengan filter kategori dan modal preview interaktif (tampilan HP/Desktop, tombol *Buka Undangan*, countdown live, amplop digital + salin rekening, serta demo RSVP & ucapan).
++- **Price List Terjangkau**: 4 pilihan paket mulai dari **Rp 59.000** (Paket Hemat, Populer, Eksklusif, dan Custom Full) + daftar add-on opsional.
++- **Katalog & Live Sample Interaktif**: 16 tema undangan (Pernikahan, Khitanan, Ulang Tahun, Aqiqah & Syukuran) lengkap dengan filter kategori dan modal preview interaktif (tampilan HP/Desktop, tombol *Buka Undangan*, countdown live, amplop digital + salin rekening, serta demo RSVP & ucapan).
+ - **Form Request Custom Undangan**: Pelanggan dapat mengisi jenis acara, paket, referensi tema, estimasi budget, tanggal acara, dan catatan custom lalu mengirim ringkasan terstruktur langsung ke WhatsApp Anda atau menyalin ke clipboard.
+ - **Siap Deploy di Vercel**: Sudah dilengkapi `vercel.json` (clean URLs, security headers, cache headers) tanpa proses build yang rumit.
+ 
+diff --git a/assets/samples/antariksa-0.svg b/assets/samples/antariksa-0.svg
+new file mode 100644
+index 0000000..565de46
+--- /dev/null
++++ b/assets/samples/antariksa-0.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#3d3a6b"/><circle cx="0" cy="20" r="1" fill="#fff"/><circle cx="97" cy="73" r="2" fill="#fff"/><circle cx="194" cy="126" r="3" fill="#fff"/><circle cx="291" cy="179" r="1" fill="#fff"/><circle cx="388" cy="232" r="2" fill="#fff"/><circle cx="85" cy="285" r="3" fill="#fff"/><circle cx="182" cy="338" r="1" fill="#fff"/><circle cx="279" cy="391" r="2" fill="#fff"/><circle cx="376" cy="64" r="3" fill="#fff"/><circle cx="73" cy="117" r="1" fill="#fff"/><circle cx="170" cy="170" r="2" fill="#fff"/><circle cx="267" cy="223" r="3" fill="#fff"/><circle cx="364" cy="276" r="1" fill="#fff"/><circle cx="61" cy="329" r="2" fill="#fff"/><circle cx="158" cy="382" r="3" fill="#fff"/><circle cx="255" cy="55" r="1" fill="#fff"/><circle cx="352" cy="108" r="2" fill="#fff"/><circle cx="49" cy="161" r="3" fill="#fff"/><circle cx="146" cy="214" r="1" fill="#fff"/><circle cx="243" cy="267" r="2" fill="#fff"/><circle cx="340" cy="320" r="3" fill="#fff"/><circle cx="37" cy="373" r="1" fill="#fff"/><circle cx="134" cy="46" r="2" fill="#fff"/><circle cx="231" cy="99" r="3" fill="#fff"/><circle cx="328" cy="152" r="1" fill="#fff"/><circle cx="25" cy="205" r="2" fill="#fff"/><circle cx="122" cy="258" r="3" fill="#fff"/><circle cx="219" cy="311" r="1" fill="#fff"/><circle cx="316" cy="364" r="2" fill="#fff"/><circle cx="13" cy="37" r="3" fill="#fff"/><circle cx="110" cy="90" r="1" fill="#fff"/><circle cx="207" cy="143" r="2" fill="#fff"/><circle cx="304" cy="196" r="3" fill="#fff"/><circle cx="1" cy="249" r="1" fill="#fff"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/antariksa-1.svg b/assets/samples/antariksa-1.svg
+new file mode 100644
+index 0000000..c65aa12
+--- /dev/null
++++ b/assets/samples/antariksa-1.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><circle cx="110" cy="150" r="52" fill="#f2a65a"/><ellipse cx="110" cy="150" rx="88" ry="17" fill="none" stroke="#ffe2b8" stroke-width="7"/><g transform="translate(260 240) rotate(28)"><path d="M0-80Q38-40 28 45H-28Q-38-40 0-80Z" fill="#fff"/><circle cy="-20" r="14" fill="#6cc4d9"/><path d="M-28 15L-52 60L-27 45ZM28 15L52 60L27 45Z" fill="#e8605a"/><path d="M-16 47L0 95L16 47Z" fill="#ffc857"/></g></svg>
+\ No newline at end of file
+diff --git a/assets/samples/antariksa-2.svg b/assets/samples/antariksa-2.svg
+new file mode 100644
+index 0000000..cbed7b3
+--- /dev/null
++++ b/assets/samples/antariksa-2.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><path d="M0 410Q200 350 400 410V700H0Z" fill="#c9c3e6"/><circle cx="70" cy="420" r="18" fill="#aaa2d1"/><circle cx="330" cy="430" r="27" fill="#aaa2d1"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/antariksa.svg b/assets/samples/antariksa.svg
+new file mode 100644
+index 0000000..846c74a
+--- /dev/null
++++ b/assets/samples/antariksa.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#3d3a6b"/><circle cx="0" cy="20" r="1" fill="#fff"/><circle cx="97" cy="73" r="2" fill="#fff"/><circle cx="194" cy="126" r="3" fill="#fff"/><circle cx="291" cy="179" r="1" fill="#fff"/><circle cx="388" cy="232" r="2" fill="#fff"/><circle cx="85" cy="285" r="3" fill="#fff"/><circle cx="182" cy="338" r="1" fill="#fff"/><circle cx="279" cy="391" r="2" fill="#fff"/><circle cx="376" cy="64" r="3" fill="#fff"/><circle cx="73" cy="117" r="1" fill="#fff"/><circle cx="170" cy="170" r="2" fill="#fff"/><circle cx="267" cy="223" r="3" fill="#fff"/><circle cx="364" cy="276" r="1" fill="#fff"/><circle cx="61" cy="329" r="2" fill="#fff"/><circle cx="158" cy="382" r="3" fill="#fff"/><circle cx="255" cy="55" r="1" fill="#fff"/><circle cx="352" cy="108" r="2" fill="#fff"/><circle cx="49" cy="161" r="3" fill="#fff"/><circle cx="146" cy="214" r="1" fill="#fff"/><circle cx="243" cy="267" r="2" fill="#fff"/><circle cx="340" cy="320" r="3" fill="#fff"/><circle cx="37" cy="373" r="1" fill="#fff"/><circle cx="134" cy="46" r="2" fill="#fff"/><circle cx="231" cy="99" r="3" fill="#fff"/><circle cx="328" cy="152" r="1" fill="#fff"/><circle cx="25" cy="205" r="2" fill="#fff"/><circle cx="122" cy="258" r="3" fill="#fff"/><circle cx="219" cy="311" r="1" fill="#fff"/><circle cx="316" cy="364" r="2" fill="#fff"/><circle cx="13" cy="37" r="3" fill="#fff"/><circle cx="110" cy="90" r="1" fill="#fff"/><circle cx="207" cy="143" r="2" fill="#fff"/><circle cx="304" cy="196" r="3" fill="#fff"/><circle cx="1" cy="249" r="1" fill="#fff"/><circle cx="110" cy="150" r="52" fill="#f2a65a"/><ellipse cx="110" cy="150" rx="88" ry="17" fill="none" stroke="#ffe2b8" stroke-width="7"/><g transform="translate(260 240) rotate(28)"><path d="M0-80Q38-40 28 45H-28Q-38-40 0-80Z" fill="#fff"/><circle cy="-20" r="14" fill="#6cc4d9"/><path d="M-28 15L-52 60L-27 45ZM28 15L52 60L27 45Z" fill="#e8605a"/><path d="M-16 47L0 95L16 47Z" fill="#ffc857"/></g><path d="M0 410Q200 350 400 410V700H0Z" fill="#c9c3e6"/><circle cx="70" cy="420" r="18" fill="#aaa2d1"/><circle cx="330" cy="430" r="27" fill="#aaa2d1"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/balon-0.svg b/assets/samples/balon-0.svg
+new file mode 100644
+index 0000000..1b97385
+--- /dev/null
++++ b/assets/samples/balon-0.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#fbe4e8"/><circle cx="200" cy="200" r="150" fill="#fff1dc"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/balon-1.svg b/assets/samples/balon-1.svg
+new file mode 100644
+index 0000000..943754e
+--- /dev/null
++++ b/assets/samples/balon-1.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><path d="M90 204q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="90" cy="170" rx="27" ry="34" fill="#ef8fa3"/><path d="M150 149q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="150" cy="115" rx="27" ry="34" fill="#f6bd60"/><path d="M225 184q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="225" cy="150" rx="27" ry="34" fill="#84a59d"/><path d="M300 139q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="300" cy="105" rx="27" ry="34" fill="#a99bd1"/><path d="M320 249q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="320" cy="215" rx="27" ry="34" fill="#ef8fa3"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/balon-2.svg b/assets/samples/balon-2.svg
+new file mode 100644
+index 0000000..32e905b
+--- /dev/null
++++ b/assets/samples/balon-2.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect x="130" y="330" width="140" height="90" rx="12" fill="#c8667d"/><rect x="155" y="285" width="90" height="50" rx="10" fill="#f6bd60"/><path d="M200 285V255" stroke="#7c4a55" stroke-width="6"/><circle cx="200" cy="246" r="9" fill="#ff9f1c"/><path d="M0 420H400V700H0Z" fill="#fdf3ee"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/balon.svg b/assets/samples/balon.svg
+new file mode 100644
+index 0000000..a13e53e
+--- /dev/null
++++ b/assets/samples/balon.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#fbe4e8"/><circle cx="200" cy="200" r="150" fill="#fff1dc"/><path d="M90 204q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="90" cy="170" rx="27" ry="34" fill="#ef8fa3"/><path d="M150 149q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="150" cy="115" rx="27" ry="34" fill="#f6bd60"/><path d="M225 184q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="225" cy="150" rx="27" ry="34" fill="#84a59d"/><path d="M300 139q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="300" cy="105" rx="27" ry="34" fill="#a99bd1"/><path d="M320 249q-8 40 4 80" fill="none" stroke="#8a7a99" stroke-width="1.5"/><ellipse cx="320" cy="215" rx="27" ry="34" fill="#ef8fa3"/><rect x="130" y="330" width="140" height="90" rx="12" fill="#c8667d"/><rect x="155" y="285" width="90" height="50" rx="10" fill="#f6bd60"/><path d="M200 285V255" stroke="#7c4a55" stroke-width="6"/><circle cx="200" cy="246" r="9" fill="#ff9f1c"/><path d="M0 420H400V700H0Z" fill="#fdf3ee"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/layang-0.svg b/assets/samples/layang-0.svg
+new file mode 100644
+index 0000000..e29486a
+--- /dev/null
++++ b/assets/samples/layang-0.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#d6ecf5"/><circle cx="305" cy="110" r="48" fill="#ffe29a"/><path d="M0 360Q110 270 220 350T400 320V700H0Z" fill="#a9cfa0"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/layang-1.svg b/assets/samples/layang-1.svg
+new file mode 100644
+index 0000000..762161f
+--- /dev/null
++++ b/assets/samples/layang-1.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><g transform="translate(120 170) scale(1)"><path d="M0-45L30 0L0 55L-30 0Z" fill="#d9674c"/><path d="M0-45V55M-30 0H30" stroke="#fff" stroke-width="2"/><path d="M0 55q20 25-5 45t5 45" fill="none" stroke="#d9674c" stroke-width="3"/></g><g transform="translate(270 230) scale(0.7)"><path d="M0-45L30 0L0 55L-30 0Z" fill="#3a7ca5"/><path d="M0-45V55M-30 0H30" stroke="#fff" stroke-width="2"/><path d="M0 55q20 25-5 45t5 45" fill="none" stroke="#3a7ca5" stroke-width="3"/></g><g transform="translate(215 105) scale(0.5)"><path d="M0-45L30 0L0 55L-30 0Z" fill="#e7a33e"/><path d="M0-45V55M-30 0H30" stroke="#fff" stroke-width="2"/><path d="M0 55q20 25-5 45t5 45" fill="none" stroke="#e7a33e" stroke-width="3"/></g></svg>
+\ No newline at end of file
+diff --git a/assets/samples/layang-2.svg b/assets/samples/layang-2.svg
+new file mode 100644
+index 0000000..64ff921
+--- /dev/null
++++ b/assets/samples/layang-2.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><path d="M0 420Q200 370 400 430V700H0Z" fill="#7fae62"/><path d="M0 470Q200 430 400 480V700H0Z" fill="#f4efd9"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/layang.svg b/assets/samples/layang.svg
+new file mode 100644
+index 0000000..79a5506
+--- /dev/null
++++ b/assets/samples/layang.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#d6ecf5"/><circle cx="305" cy="110" r="48" fill="#ffe29a"/><path d="M0 360Q110 270 220 350T400 320V700H0Z" fill="#a9cfa0"/><g transform="translate(120 170) scale(1)"><path d="M0-45L30 0L0 55L-30 0Z" fill="#d9674c"/><path d="M0-45V55M-30 0H30" stroke="#fff" stroke-width="2"/><path d="M0 55q20 25-5 45t5 45" fill="none" stroke="#d9674c" stroke-width="3"/></g><g transform="translate(270 230) scale(0.7)"><path d="M0-45L30 0L0 55L-30 0Z" fill="#3a7ca5"/><path d="M0-45V55M-30 0H30" stroke="#fff" stroke-width="2"/><path d="M0 55q20 25-5 45t5 45" fill="none" stroke="#3a7ca5" stroke-width="3"/></g><g transform="translate(215 105) scale(0.5)"><path d="M0-45L30 0L0 55L-30 0Z" fill="#e7a33e"/><path d="M0-45V55M-30 0H30" stroke="#fff" stroke-width="2"/><path d="M0 55q20 25-5 45t5 45" fill="none" stroke="#e7a33e" stroke-width="3"/></g><path d="M0 420Q200 370 400 430V700H0Z" fill="#7fae62"/><path d="M0 470Q200 430 400 480V700H0Z" fill="#f4efd9"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/rembulan-0.svg b/assets/samples/rembulan-0.svg
+new file mode 100644
+index 0000000..65d033b
+--- /dev/null
++++ b/assets/samples/rembulan-0.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#cfe3dc"/><circle cx="200" cy="165" r="100" fill="#fff3cf"/><circle cx="238" cy="140" r="85" fill="#cfe3dc"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/rembulan-1.svg b/assets/samples/rembulan-1.svg
+new file mode 100644
+index 0000000..fea5da3
+--- /dev/null
++++ b/assets/samples/rembulan-1.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><g fill="#2f6b5a"><path d="M130 420V310Q130 250 200 215Q270 250 270 310V420Z"/><path d="M75 420V230L88 200L101 230V420ZM299 420V230L312 200L325 230V420Z"/></g><path d="M180 420V350Q200 315 220 350V420Z" fill="#fff3cf"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/rembulan-2.svg b/assets/samples/rembulan-2.svg
+new file mode 100644
+index 0000000..142d2ef
+--- /dev/null
++++ b/assets/samples/rembulan-2.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><path d="M0 405Q80 370 140 415T270 410T400 395V700H0Z" fill="#8fb79c"/><path d="M0 450Q200 420 400 455V700H0Z" fill="#f4f3e8"/></svg>
+\ No newline at end of file
+diff --git a/assets/samples/rembulan.svg b/assets/samples/rembulan.svg
+new file mode 100644
+index 0000000..fb7168b
+--- /dev/null
++++ b/assets/samples/rembulan.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#cfe3dc"/><circle cx="200" cy="165" r="100" fill="#fff3cf"/><circle cx="238" cy="140" r="85" fill="#cfe3dc"/><g fill="#2f6b5a"><path d="M130 420V310Q130 250 200 215Q270 250 270 310V420Z"/><path d="M75 420V230L88 200L101 230V420ZM299 420V230L312 200L325 230V420Z"/></g><path d="M180 420V350Q200 315 220 350V420Z" fill="#fff3cf"/><path d="M0 405Q80 370 140 415T270 410T400 395V700H0Z" fill="#8fb79c"/><path d="M0 450Q200 420 400 455V700H0Z" fill="#f4f3e8"/></svg>
+\ No newline at end of file
+diff --git a/js/samples-data.js b/js/samples-data.js
+index c3c6ff0..8c8770d 100644
+--- a/js/samples-data.js
++++ b/js/samples-data.js
+@@ -414,8 +414,8 @@ window.INVITATION_SAMPLES = [
+     layoutVariant: "photo-parallax",
+     parallax: true,
+     image: "assets/samples/senja-uluwatu.jpg",
+-    tierBadge: "Mulai Rp 79rb",
+-    recommendedPackage: "Paket Populer (Rp 79.000)",
++    tierBadge: "Mulai Rp 129rb",
++    recommendedPackage: "Paket Eksklusif (Rp 129.000)",
+     description: "Foto tebing senja & paviliun kain putih yang bergerak pelan saat di-scroll, memberi kedalaman cinematic untuk beach & cliff wedding.",
+     palette: {
+       surface: "#2a1f18",
+@@ -492,8 +492,8 @@ window.INVITATION_SAMPLES = [
+     layoutVariant: "photo-parallax",
+     parallax: true,
+     image: "assets/samples/villa-zaitun.jpg",
+-    tierBadge: "Mulai Rp 79rb",
+-    recommendedPackage: "Paket Populer (Rp 79.000)",
++    tierBadge: "Mulai Rp 129rb",
++    recommendedPackage: "Paket Eksklusif (Rp 129.000)",
+     description: "Dinding kapur, daun zaitun, dan bayangan siang yang bergeser pelan — layout paralaks tenang untuk intimate courtyard wedding.",
+     palette: {
+       surface: "#ece6db",
+@@ -646,8 +646,8 @@ window.INVITATION_SAMPLES = [
+     layoutVariant: "photo-parallax",
+     parallax: true,
+     image: "assets/samples/lentera-malam.jpg",
+-    tierBadge: "Mulai Rp 79rb",
+-    recommendedPackage: "Paket Populer (Rp 79.000)",
++    tierBadge: "Mulai Rp 129rb",
++    recommendedPackage: "Paket Eksklusif (Rp 129.000)",
+     description: "Lentera gantung dan meja makan malam yang bergerak berlapis — efek paralaks hangat untuk gala dinner, sweet seventeen, atau after-party.",
+     palette: {
+       surface: "#1a120c",
+@@ -709,19 +709,29 @@ window.INVITATION_SAMPLES = [
+ // Tema ilustrasi berlapis (3D / animasi)
+ (function () {
+   const list = window.INVITATION_SAMPLES;
+-  function addLayered(baseId, id, name, styleTag, accent, paper) {
++  function addLayered(baseId, id, name, styleTag, accent, paper, preview = {}) {
+     const base = list.find((s) => s.id === baseId);
+     list.unshift({
+       ...base,
+       id, name, styleTag,
+       image: `assets/samples/${id.split("-")[0]}.svg`,
+       layers: [0, 1, 2].map((i) => `assets/samples/${id.split("-")[0]}-${i}.svg`),
+-      tierBadge: "Eksklusif",
+-      recommendedPackage: "Paket Eksklusif",
++      tierBadge: "Mulai Rp 129rb",
++      recommendedPackage: "Paket Eksklusif (Rp 129.000)",
+       description: `${styleTag}: ilustrasi berlapis yang bergerak dengan kedalaman 3D.`,
++      preview: { ...base.preview, ...preview },
+       palette: { ...base.palette, accent, contentBg: paper, frameBg: paper, accentSoft: `${accent}22` }
+     });
+   }
+   addLayered("taman-botani", "teratai-kolam", "Teratai — Kolam Pagi", "Lukisan Kolam Teratai", "#4f7f78", "#f3f6f1");
+   addLayered("nusa-klasik", "joglo-kertas", "Joglo Kertas — Pop-up 3D", "Paper-cut 3D", "#8a4b32", "#f7ecd8");
++  addLayered("ceria-nusantara", "layang-sawah", "Layang Sawah — Langit Ceria", "Layang-layang 3D", "#3a7ca5", "#f6f4e6");
++  addLayered("pastel-confetti", "antariksa-cilik", "Antariksa Cilik — Roket Pesta", "Petualangan Luar Angkasa", "#5b4b9a", "#f4f2fb", {
++    monogram: "7th", kicker: "Space Birthday Party", title: "Arjuna",
++    quote: "\"Siap meluncur! Ayo rayakan ulang tahun ke-7 Arjuna bersama.\"",
++    hosts: [{ initial: "A", name: "Arjuna Pradipta", parents: "Putra tercinta Keluarga Pradipta", ig: "Acara Keluarga" }],
++    guestName: "Teman-teman Arjuna"
++  });
++  addLayered("seruni-syukuran", "rembulan-teduh", "Rembulan Teduh — Kubah Senja", "Siluet Kubah & Bulan", "#2f6b5a", "#f4f3e8");
++  addLayered("pastel-confetti", "balon-pesta", "Balon Pesta — Kue Manis", "Balon & Kue 3D", "#c8667d", "#fdf3ee");
+ })();

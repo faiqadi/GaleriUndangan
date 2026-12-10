@@ -414,8 +414,8 @@ window.INVITATION_SAMPLES = [
     layoutVariant: "photo-parallax",
     parallax: true,
     image: "assets/samples/senja-uluwatu.jpg",
-    tierBadge: "Mulai Rp 79rb",
-    recommendedPackage: "Paket Populer (Rp 79.000)",
+    tierBadge: "Mulai Rp 129rb",
+    recommendedPackage: "Paket Eksklusif (Rp 129.000)",
     description: "Foto tebing senja & paviliun kain putih yang bergerak pelan saat di-scroll, memberi kedalaman cinematic untuk beach & cliff wedding.",
     palette: {
       surface: "#2a1f18",
@@ -492,8 +492,8 @@ window.INVITATION_SAMPLES = [
     layoutVariant: "photo-parallax",
     parallax: true,
     image: "assets/samples/villa-zaitun.jpg",
-    tierBadge: "Mulai Rp 79rb",
-    recommendedPackage: "Paket Populer (Rp 79.000)",
+    tierBadge: "Mulai Rp 129rb",
+    recommendedPackage: "Paket Eksklusif (Rp 129.000)",
     description: "Dinding kapur, daun zaitun, dan bayangan siang yang bergeser pelan — layout paralaks tenang untuk intimate courtyard wedding.",
     palette: {
       surface: "#ece6db",
@@ -646,8 +646,8 @@ window.INVITATION_SAMPLES = [
     layoutVariant: "photo-parallax",
     parallax: true,
     image: "assets/samples/lentera-malam.jpg",
-    tierBadge: "Mulai Rp 79rb",
-    recommendedPackage: "Paket Populer (Rp 79.000)",
+    tierBadge: "Mulai Rp 129rb",
+    recommendedPackage: "Paket Eksklusif (Rp 129.000)",
     description: "Lentera gantung dan meja makan malam yang bergerak berlapis — efek paralaks hangat untuk gala dinner, sweet seventeen, atau after-party.",
     palette: {
       surface: "#1a120c",
@@ -709,19 +709,29 @@ window.INVITATION_SAMPLES = [
 // Tema ilustrasi berlapis (3D / animasi)
 (function () {
   const list = window.INVITATION_SAMPLES;
-  function addLayered(baseId, id, name, styleTag, accent, paper) {
+  function addLayered(baseId, id, name, styleTag, accent, paper, preview = {}) {
     const base = list.find((s) => s.id === baseId);
     list.unshift({
       ...base,
       id, name, styleTag,
       image: `assets/samples/${id.split("-")[0]}.svg`,
       layers: [0, 1, 2].map((i) => `assets/samples/${id.split("-")[0]}-${i}.svg`),
-      tierBadge: "Eksklusif",
-      recommendedPackage: "Paket Eksklusif",
+      tierBadge: "Mulai Rp 129rb",
+      recommendedPackage: "Paket Eksklusif (Rp 129.000)",
       description: `${styleTag}: ilustrasi berlapis yang bergerak dengan kedalaman 3D.`,
+      preview: { ...base.preview, ...preview },
       palette: { ...base.palette, accent, contentBg: paper, frameBg: paper, accentSoft: `${accent}22` }
     });
   }
   addLayered("taman-botani", "teratai-kolam", "Teratai — Kolam Pagi", "Lukisan Kolam Teratai", "#4f7f78", "#f3f6f1");
   addLayered("nusa-klasik", "joglo-kertas", "Joglo Kertas — Pop-up 3D", "Paper-cut 3D", "#8a4b32", "#f7ecd8");
+  addLayered("ceria-nusantara", "layang-sawah", "Layang Sawah — Langit Ceria", "Layang-layang 3D", "#3a7ca5", "#f6f4e6");
+  addLayered("pastel-confetti", "antariksa-cilik", "Antariksa Cilik — Roket Pesta", "Petualangan Luar Angkasa", "#5b4b9a", "#f4f2fb", {
+    monogram: "7th", kicker: "Space Birthday Party", title: "Arjuna",
+    quote: "\"Siap meluncur! Ayo rayakan ulang tahun ke-7 Arjuna bersama.\"",
+    hosts: [{ initial: "A", name: "Arjuna Pradipta", parents: "Putra tercinta Keluarga Pradipta", ig: "Acara Keluarga" }],
+    guestName: "Teman-teman Arjuna"
+  });
+  addLayered("seruni-syukuran", "rembulan-teduh", "Rembulan Teduh — Kubah Senja", "Siluet Kubah & Bulan", "#2f6b5a", "#f4f3e8");
+  addLayered("pastel-confetti", "balon-pesta", "Balon Pesta — Kue Manis", "Balon & Kue 3D", "#c8667d", "#fdf3ee");
 })();
