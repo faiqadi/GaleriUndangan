@@ -11,8 +11,8 @@ window.INVITATION_SAMPLES = [
     styleTag: "Javanese Heritage",
     layoutVariant: "heritage-split",
     image: "assets/samples/nusa-klasik.jpg",
-    tierBadge: "Mulai Rp 49rb",
-    recommendedPackage: "Paket Hemat (Rp 49.000)",
+    tierBadge: "Mulai Rp 59rb",
+    recommendedPackage: "Paket Hemat (Rp 59.000)",
     description: "Fotografi ronce melati & ukiran kayu pendopo dengan garis emas tipis, pas untuk pernikahan adat Jawa, Sunda, maupun Nusantara.",
     palette: {
       surface: "#231712",
@@ -230,8 +230,8 @@ window.INVITATION_SAMPLES = [
     styleTag: "Dusty Blue Stationery",
     layoutVariant: "stationery-card",
     image: "assets/samples/ceria-nusantara.jpg",
-    tierBadge: "Mulai Rp 49rb",
-    recommendedPackage: "Paket Hemat (Rp 49.000)",
+    tierBadge: "Mulai Rp 59rb",
+    recommendedPackage: "Paket Hemat (Rp 59.000)",
     description: "Komposisi flatlay kertas katun & pita sutra biru abu di atas batu travertine, memberi kesan hangat dan berkelas untuk syukuran keluarga.",
     palette: {
       surface: "#e7dfd3",
@@ -291,8 +291,8 @@ window.INVITATION_SAMPLES = [
     styleTag: "Parisian Blush",
     layoutVariant: "gallery-mat",
     image: "assets/samples/pastel-ribbon.jpg",
-    tierBadge: "Mulai Rp 49rb",
-    recommendedPackage: "Paket Hemat (Rp 49.000)",
+    tierBadge: "Mulai Rp 59rb",
+    recommendedPackage: "Paket Hemat (Rp 59.000)",
     description: "Bingkai galeri bernuansa blush peony & pita sifon lembut dengan sentuhan bayangan kaca fluted, ideal untuk Sweet 17th atau bridal shower.",
     palette: {
       surface: "#f2e7e5",
@@ -352,8 +352,8 @@ window.INVITATION_SAMPLES = [
     styleTag: "Mediterranean Serenity",
     layoutVariant: "architectural-inset",
     image: "assets/samples/seruni-syukuran.jpg",
-    tierBadge: "Mulai Rp 49rb",
-    recommendedPackage: "Paket Hemat (Rp 49.000)",
+    tierBadge: "Mulai Rp 59rb",
+    recommendedPackage: "Paket Hemat (Rp 59.000)",
     description: "Gerbang lengkung batu kapur dan bayangan ranting zaitun yang teduh dan damai untuk aqiqah, walimatul safar, atau syukuran rumah.",
     palette: {
       surface: "#21382d",
