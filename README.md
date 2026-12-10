@@ -33,7 +33,7 @@ Buka file `js/config.js` dan ubah data kontak dengan milik Anda:
 window.STORE_CONFIG = {
   brandName: "GaleriUndangan",
   tagline: "Undangan Digital Elegan & Terjangkau",
-  whatsappNumber: "6281234567890", // Ganti dengan nomor WA Anda (format 62...)
+  whatsappNumber: "6281393132413", // Ganti dengan nomor WA Anda (format 62...)
   instagramHandle: "@galeriundangan.id",
   email: "halo@galeriundangan.id",
   city: "Indonesia",

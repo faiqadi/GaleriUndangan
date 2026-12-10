@@ -2190,3 +2190,47 @@ textarea {
     align-items: flex-start;
   }
 }
+
+/* Floating WhatsApp Button */
+.floating-wa {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background-color: #25d366;
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.floating-wa:hover {
+  background-color: #1ebe5d;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.45);
+}
+
+.floating-wa:active {
+  transform: translateY(0);
+}
+
+/* Di layar HP, tampilkan ikon bulat saja agar tidak menutupi konten */
+@media (max-width: 640px) {
+  .floating-wa {
+    right: 16px;
+    bottom: 16px;
+    padding: 14px;
+  }
+
+  .floating-wa-label {
+    display: none;
+  }
+}
