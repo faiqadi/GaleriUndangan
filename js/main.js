@@ -355,7 +355,9 @@
       )
       .join("");
 
-    const coverMediaHtml = useParallax
+    const coverMediaHtml = sample.layers
+      ? `<div class="paper-stage"><div class="paper-tilt">${sample.layers.map((src) => `<img src="${escapeHtml(src)}" alt="" />`).join("")}</div></div>`
+      : useParallax
       ? `
           <div class="invite-parallax-stage">
             <div class="invite-parallax-layer" data-parallax="0.32">
@@ -366,8 +368,8 @@
       : `<img src="${escapeHtml(sample.image)}" alt="${escapeHtml(sample.name)}" class="invite-cover-bg" />`;
 
     previewFrame.innerHTML = `
-      <div class="invite-app" style="color:${escapeHtml(p.text)}; background:${escapeHtml(p.contentBg)};">
-        <div class="invite-cover${useParallax ? " is-parallax-cover" : ""}" id="inviteCoverScreen">
+      <div class="invite-app v-${escapeHtml(sample.layoutVariant)} t-${escapeHtml(sample.id)}" style="--acc:${escapeHtml(p.accent)}; --soft:${escapeHtml(p.accentSoft)}; --paper:${escapeHtml(p.contentBg)}; color:${escapeHtml(p.text)}; background:${escapeHtml(p.contentBg)};">
+        <div class="invite-cover${useParallax ? " is-parallax-cover" : ""}${sample.layers ? " is-layered" : ""}" id="inviteCoverScreen">
           ${coverMediaHtml}
           <div class="invite-cover-scrim" aria-hidden="true"></div>
           <div class="invite-cover-foreground">
@@ -484,6 +486,7 @@
       openBtn.addEventListener("click", () => {
         coverEl.style.display = "none";
         mainEl.hidden = false;
+        revealSections(mainEl);
         renderCountdown(targetTimestamp);
         countdownInterval = setInterval(() => renderCountdown(targetTimestamp), 1000);
         const scroller = previewFrame.querySelector(".invite-app");
@@ -540,6 +543,29 @@
         showToast("Ucapan demo berhasil ditambahkan!");
       });
     }
+  }
+
+  function revealSections(root) {
+    if (prefersReducedMotion() || !("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { root: root.closest(".invite-app"), threshold: 0.08 }
+    );
+    const fx = document.createElement("div");
+    fx.className = "invite-fx";
+    fx.setAttribute("aria-hidden", "true");
+    fx.innerHTML = Array.from({ length: 10 }, (_, i) => `<i style="left:${i * 10 + 3}%;animation-delay:${(i * 7) % 10}s"></i>`).join("");
+    root.prepend(fx);
+    root.querySelectorAll(".invite-section").forEach((section) => {
+      section.classList.add("will-reveal");
+      observer.observe(section);
+    });
   }
 
   function prefersReducedMotion() {

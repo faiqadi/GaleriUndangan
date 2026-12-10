@@ -705,3 +705,23 @@ window.INVITATION_SAMPLES = [
     }
   }
 ];
+
+// Tema ilustrasi berlapis (3D / animasi)
+(function () {
+  const list = window.INVITATION_SAMPLES;
+  function addLayered(baseId, id, name, styleTag, accent, paper) {
+    const base = list.find((s) => s.id === baseId);
+    list.unshift({
+      ...base,
+      id, name, styleTag,
+      image: `assets/samples/${id.split("-")[0]}.svg`,
+      layers: [0, 1, 2].map((i) => `assets/samples/${id.split("-")[0]}-${i}.svg`),
+      tierBadge: "Eksklusif",
+      recommendedPackage: "Paket Eksklusif",
+      description: `${styleTag}: ilustrasi berlapis yang bergerak dengan kedalaman 3D.`,
+      palette: { ...base.palette, accent, contentBg: paper, frameBg: paper, accentSoft: `${accent}22` }
+    });
+  }
+  addLayered("taman-botani", "teratai-kolam", "Teratai — Kolam Pagi", "Lukisan Kolam Teratai", "#4f7f78", "#f3f6f1");
+  addLayered("nusa-klasik", "joglo-kertas", "Joglo Kertas — Pop-up 3D", "Paper-cut 3D", "#8a4b32", "#f7ecd8");
+})();
